@@ -33,10 +33,19 @@ bt['Person'].insert(("id","name","hobby"),(3,"Nutmeg","Fishing"))
 bt['Person'].insert(("id","name","hobby"),(4,"Maria","Digging"))
 bt['Person'].insert(("id","name","hobby"),(5,"Bing","Digging"))
 
-print(bt['Person']._Bing__columns)    # get column id and name by directly printing the attribute 
+print(bt['Person']._Bing__columns)    # get column id and name by directly printing the attribute.
+# results
 {0: id, 1: name, 2: age, 3: hobby} 
-print(bt['Person'].get_columnnames()) # get a list of column names
-['id', 'name', 'age', 'hobby']
+
+# loop through the Bing table rows to view what object the rows are made of.
+for idx, row in bt['Person']._Bing__rows.items():
+    print(idx, row)
+# results
+0 Row(id:0, cells:{0: Cell(columnid:0, value: 1), 1: Cell(columnid:1, value: John), 2: Cell(columnid:2, value: 35)})
+1 Row(id:1, cells:{0: Cell(columnid:0, value: 2), 1: Cell(columnid:1, value: Jane), 2: Cell(columnid:2, value: 17)})
+2 Row(id:2, cells:{0: Cell(columnid:0, value: 3), 1: Cell(columnid:1, value: Nutmeg), 3: Cell(columnid:3, value: Fishing)})
+3 Row(id:3, cells:{0: Cell(columnid:0, value: 4), 1: Cell(columnid:1, value: Maria), 3: Cell(columnid:3, value: Digging)})
+4 Row(id:4, cells:{0: Cell(columnid:0, value: 5), 1: Cell(columnid:1, value: Bing), 3: Cell(columnid:3, value: Digging)})
 ```
 Now you can see column names have been created and maintained (eg. id has been assigned).
 Please note that is a quirky way to access an internal 'private' attribute of a python object.
