@@ -1,6 +1,8 @@
 Welcome to the Bintang wiki!
 
-We create this tool from online resources and now want give it back and hopefully useful :).
+We create this tool from online resources and now want give it back and hopefully useful and you have fun :).
+
+Please note that this package and documentation is aimed for beginners who want to learn and use Python like the author.
 
 Bintang is the simplest temporary database that you can create and update with a few line of codes. Data is organised in a table with rows and columns (tabular) and there is no need to define schema beforehand (dynamic schema).
 
