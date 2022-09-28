@@ -3,6 +3,7 @@ Bintang is a class, so to start to use it, you have to create your own object ou
 import bintang
 bt = bintang.Bintang() # create a Bintang object called bt
 print(bt)
+# results
 {
   "name": null,
   "tables": []
@@ -16,6 +17,7 @@ Lets create a table so we can see what will change within bt object.
 ```
 bt.create_table('Person')
 print(bt)
+# results
 {
   "name": null,
   "tables": [
@@ -47,10 +49,5 @@ for idx, row in bt['Person']._Bing__rows.items():
 3 Row(id:3, cells:{0: Cell(columnid:0, value: 4), 1: Cell(columnid:1, value: Maria), 3: Cell(columnid:3, value: Digging)})
 4 Row(id:4, cells:{0: Cell(columnid:0, value: 5), 1: Cell(columnid:1, value: Bing), 3: Cell(columnid:3, value: Digging)})
 ```
-Now you can see column names have been created and maintained (eg. id has been assigned).
-Please note that is a quirky way to access an internal 'private' attribute of a python object.
-
-
-
-
-
+Now you can see column names have been created and maintained (eg. id has been assigned) and cells in each row refers to a columnid.
+In the next section we'll discover more how can we use Bintang in more useful ways.
