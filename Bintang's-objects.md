@@ -27,7 +27,7 @@ print(bt)
 ```
 Now you can see table Person is added in bt object. This tables list will add up whenever you add more tables.
 
-Lets add some data into table Person so we can inspect other objects have created in the background.
+Lets add some data into table Person so we can inspect other objects created in the background.
 To access insert function from table Person, first we access the table name from bt (eg. bt['Person']) then access its insert function (eg. .insert()). 
 ```
 bt['Person'].insert(("id","name","age"),(1,"John",35))
