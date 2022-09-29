@@ -28,14 +28,18 @@ print(bt)
 Now you can see table Person is added in bt object. This tables list will add up whenever you add more tables.
 
 Lets add some data into table Person so we can inspect other objects have created in the background.
-To access insert function from table Person, first we access the table name from bt (bt['Person']) then access its insert function (eg. .insert().
+To access insert function from table Person, first we access the table name from bt (eg. bt['Person']) then access its insert function (eg. .insert()). 
 ```
 bt['Person'].insert(("id","name","age"),(1,"John",35))
 bt['Person'].insert(("id","name","age"),[2,"Jane",17])
 bt['Person'].insert(("id","name","hobby"),(3,"Nutmeg","Fishing"))
 bt['Person'].insert(("id","name","hobby"),(4,"Maria","Digging"))
 bt['Person'].insert(("id","name","hobby"),(5,"Bing","Digging"))
+```
+We can also do insert from bt object for eg. bt.insert(tablename, columnname, values). This function actually wraps the insert function belongs to Bing table and pass the three arguments.
 
+Lets do something else. 
+```
 print(bt['Person']._Bing__columns)    # get column id and name by directly printing the attribute.
 # results
 {0: id, 1: name, 2: age, 3: hobby} 
