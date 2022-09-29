@@ -8,7 +8,7 @@ We have been using Bintang to cleanse and transform our dataset on the fly befor
 
 To get started, please go to the [README.md](https://github.com/tomexiskandar/bintang)
 
-Credits
+## Credits
 
 We create this tool from online resources and now want give it back and hopefully useful and you can have fun :).
 
