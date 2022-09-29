@@ -11,7 +11,7 @@ We have been using Bintang to cleanse and transform our dataset on the fly befor
 To get started, please go to the [README.md](https://github.com/tomexiskandar/bintang)
 
 Credits:
-- those people who have shared their knowledge and passion
+- to people who have shared their knowledge and passion in the internet.
 - to contributors at https://foss.heptapod.net/openpyxl/openpyxl
 - to contributors at https://github.com/mkleehammer/pyodbc
 
