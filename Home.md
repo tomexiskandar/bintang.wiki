@@ -13,8 +13,6 @@ To get started, please go to the [README.md](https://github.com/tomexiskandar/bi
 We create this tool from online resources and now want give it back and hopefully useful and you can have fun :).
 
 My special thanks to:
-- people who have shared their knowledge and passion in the internet.
-- contributors at https://foss.heptapod.net/openpyxl/openpyxl
-- contributors at https://github.com/mkleehammer/pyodbc
-
+- amazing people who have shared their knowledge and passion in the internet.
+- fabulous contributors to the packages that Bintang uses.
 
