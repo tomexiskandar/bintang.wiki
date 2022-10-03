@@ -36,7 +36,7 @@ bt['Person'].insert(("id","name","hobby"),(3,"Nutmeg","Fishing"))
 bt['Person'].insert(("id","name","hobby"),(4,"Maria","Digging"))
 bt['Person'].insert(("id","name","hobby"),(5,"Bing","Digging"))
 ```
-We can also do insert from bt object for eg. bt.insert(tablename, columnname, values). This function actually wraps the insert function belongs to Bing table and pass the three arguments.
+We can also do insert from bt object for eg. bt.insert(tablename, columnname, values). This function actually wraps the insert function belongs to Bing table and pass the three parameters.
 
 Lets do something else. 
 ```
