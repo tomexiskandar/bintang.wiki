@@ -40,12 +40,12 @@ We can also do insert from bt object for eg. bt.insert(tablename, columnname, va
 
 Lets do something else. 
 ```
-print(bt['Person']._Bing__columns)    # get column id and name by directly printing the attribute.
+print(bt['Person']._Table__columns)    # get column id and name by directly printing the attribute.
 # results
 {0: id, 1: name, 2: age, 3: hobby} 
 
 # loop through the Bing table rows to view what object the rows are made of.
-for idx, row in bt['Person']._Bing__rows.items():
+for idx, row in bt['Person']._Table__rows.items():
     print(idx, row)
 # results
 0 Row(id:0, cells:{0: Cell(columnid:0, value: 1), 1: Cell(columnid:1, value: John), 2: Cell(columnid:2, value: 35)})
