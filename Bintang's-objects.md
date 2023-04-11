@@ -30,11 +30,11 @@ Now you can see table Person is added in bt object. This tables list will add up
 Lets add some data into table Person so we can inspect other objects created in the background.
 To access insert function from table Person, first we access the table name from bt (eg. bt['Person']) then access its insert function (eg. .insert()). 
 ```
-bt['Person'].insert(("id","name","age"),(1,"John",35))
-bt['Person'].insert(("id","name","age"),[2,"Jane",17])
-bt['Person'].insert(("id","name","hobby"),(3,"Nutmeg","Fishing"))
-bt['Person'].insert(("id","name","hobby"),(4,"Maria","Digging"))
-bt['Person'].insert(("id","name","hobby"),(5,"Bing","Digging"))
+bt['Person'].insert((1,"John",35), ("id","name","age"))
+bt['Person'].insert([2,"Jane",17], ("id","name","age"))
+bt['Person'].insert((3,"Nutmeg","Fishing"), ("id","name","hobby"))
+bt['Person'].insert((4,"Maria","Digging"), ("id","name","hobby"))
+bt['Person'].insert((5,"Bing","Digging"), ("id","name","hobby"))
 ```
 We can also do insert from bt object for eg. bt.insert(tablename, columnname, values). This function actually wraps the insert function belongs to Bing table and pass the three parameters.
 
