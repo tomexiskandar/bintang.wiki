@@ -10,7 +10,7 @@ print(bt)
 }
 ```
 As you can see, bt object holds a list of table which is empty at this moment. The print(bt) above returns a text presentative about bt instead the real Bintang's object attributes which can be complicated to be represented. So you cannot add a table by just doing bt.tables.append('my new table').
-In the background, tables in a Bintang object are made from Table class which is a tabular and dynamic schema by design. So you'll find a lot terms like row, columnname, index during the course of this documentation.
+In the background, tables in a Bintang object are made from Table class which is a tabular and dynamic schema by design. So you'll find a lot terms like row, columns, index during the course of this documentation.
 
 Bintang is powered by its lightweight Table object, which is a class that holds other lower level objects, row, column and cell.
 Lets create a table so we can see what will change within bt object.
@@ -36,7 +36,7 @@ bt['Person'].insert((3,"Nutmeg","Fishing"), ("id","name","hobby"))
 bt['Person'].insert((4,"Maria","Digging"), ("id","name","hobby"))
 bt['Person'].insert((5,"Bing","Digging"), ("id","name","hobby"))
 ```
-We can also do insert from bt object for eg. bt.insert(tablename, columnname, values). This function actually wraps the insert function belongs to Bing table and pass the three parameters.
+We can also do insert from bt object for eg. bt.insert(tablename, record, columns). This function actually wraps the insert function belongs to Table and pass the three parameters.
 
 Lets do something else. 
 ```
