@@ -54,4 +54,4 @@ for idx, row in bt['Person']._Table__rows.items():
 3 Row(id:3, cells:{0: Cell(columnid:0, value: 4), 1: Cell(columnid:1, value: Maria), 3: Cell(columnid:3, value: Digging)})
 4 Row(id:4, cells:{0: Cell(columnid:0, value: 5), 1: Cell(columnid:1, value: Bing), 3: Cell(columnid:3, value: Digging)})
 ```
-Now you can see column names have been created and maintained (eg. id has been assigned) and cells in each row refers to a columnid. Of course this loop result doesn't look useful for end users as it's just to demonstrate how the internal objects work. You'd better go to readme.rst and use iterrows function instead.
+Now you can see column names have been created and maintained (eg. id has been assigned) and cells in each row refers to a columnid. Of course this loop result doesn't look useful for end users as it's just to demonstrate how the internal objects work. You'd better go to [README.md](https://github.com/tomexiskandar/bintang) and use iterrows() function instead.
