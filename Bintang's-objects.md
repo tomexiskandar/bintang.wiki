@@ -9,7 +9,7 @@ print(bt)
   "tables": []
 }
 ```
-As you can see, bt object holds a list of table which is empty at this moment. The print(bt) above returns a text presentative about bt instead the real Bintang's object attributes which can be complicated to be represented. So you cannot add a table by just doing bt.tables.append('my new table').
+As you can see, bt object holds a list of table which is empty at this moment. The print(bt) above returns a text presentation about bt instead the real Bintang's object attributes which can be complicated to be represented. So you cannot add a table by just doing bt.tables.append('my new table').
 In the background, tables in a Bintang object are made from Table class which is a tabular and dynamic schema by design. So you'll find a lot terms like row, columns, index during the course of this documentation.
 
 Bintang is powered by its lightweight Table object, which is a class that holds other lower level objects, row, column and cell.
@@ -54,4 +54,4 @@ for idx, row in bt['Person']._Table__rows.items():
 3 Row(id:3, cells:{0: Cell(columnid:0, value: 4), 1: Cell(columnid:1, value: Maria), 3: Cell(columnid:3, value: Digging)})
 4 Row(id:4, cells:{0: Cell(columnid:0, value: 5), 1: Cell(columnid:1, value: Bing), 3: Cell(columnid:3, value: Digging)})
 ```
-Now you can see column names have been created and maintained (eg. id has been assigned) and cells in each row refers to a columnid. Of course this page doesn't look useful for end users as it's just to demonstrate how the internal objects work.
+Now you can see column names have been created and maintained (eg. id has been assigned) and cells in each row refers to a columnid. Of course this loop result doesn't look useful for end users as it's just to demonstrate how the internal objects work. You'd better go to readme.rst and use iterrows function instead.
