@@ -6,13 +6,13 @@ Bintang is the simplest temporary database that you can create and update with a
 
 We have been using Bintang to cleanse and transform our dataset on the fly before the data landing to our database servers. In turns out our servers can reduce a ton of user-define functions/procedures, thus improves their availability and portability.
 
-Please go to the [README.md](https://github.com/tomexiskandar/bintang) to get started and more info.
+Please go to the [README.md](https://github.com/tomexiskandar/bintang) to get started.
 
 ## Credits
 
-We create this tool from online resources and now want give it back and hopefully useful and you can have fun :).
+We create this tool from online resources and now want to give it back and it is hopefully useful and you can have fun :).
 
 My special thanks to:
 - amazing people who have shared their knowledge and passion in the internet.
-- fabulous contributors to the packages that Bintang uses.
+- fabulous contributors to all packages that Bintang depended on.
 
