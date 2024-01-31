@@ -42,7 +42,7 @@ Lets do something else.
 ```
 print(bt['Person']._Table__columns)    # get column id and name by directly printing the attribute.
 # results
-{0: id, 1: name, 2: age, 3: hobby} 
+{10: id, 11: name, 12: age, 13: hobby} 
 
 # loop through the Bing table rows to view what object the rows are made of.
 for idx, row in bt['Person']._Table__rows.items():
