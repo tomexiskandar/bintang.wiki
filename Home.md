@@ -10,7 +10,7 @@ Please go to the [README.md](https://github.com/tomexiskandar/bintang) to get st
 
 ## Credits
 
-We create this program from online resources and now want to give it back and hopefully useful and you can have fun :).
+I create this program from online resources and now want to give it back and hopefully useful and you can have fun :).
 
 My special thanks to:
 - amazing people who have shared their knowledge and passion in the internet.
